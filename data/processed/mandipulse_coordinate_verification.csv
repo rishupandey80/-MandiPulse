@@ -1,0 +1,5 @@
+market_name,candidate_available,candidate_location,evidence_level,verification_status
+Ghaziabad,False,,Not established,PENDING
+Hapur,True,New Mandi locality,OSM locality coordinates,NOT VERIFIED AS APMC GATE
+Muradnagar,True,Town centre,Town-level coordinates,NOT VERIFIED AS APMC GATE
+Noida,True,Sector 88,Sector-level coordinates,NOT VERIFIED AS APMC GATE

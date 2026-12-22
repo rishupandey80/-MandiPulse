@@ -1,0 +1,454 @@
+category_id,commodity_id,commodity_disp_name
+1.0,1,Wheat
+1.0,2,Paddy(Dhan)(Common)
+1.0,3,Rice
+1.0,4,Maize
+1.0,5,Jowar (Sorghum)
+1.0,6,Bengal Gram (Gram)(Whole)
+1.0,7,Red Gram
+1.0,8,Black Gram (Urad Beans)(Whole)
+1.0,9,Green Gram (Moong)(Whole)
+5.0,10,Groundnut
+6.0,11,"Sesamum (Sesame, Gingelly, Til)"
+6.0,12,Mustard
+6.0,13,Soyabean
+6.0,14,Sunflower
+7.0,15,Cotton
+7.0,16,Jute
+5.0,17,Apple
+5.0,18,Orange
+5.0,19,Banana
+5.0,20,Mango
+5.0,21,Pineapple
+5.0,22,Grapes
+4.0,23,Onion
+4.0,24,Potato
+4.0,25,Garlic
+4.0,26,Chili Red
+4.0,27,Ginger (Dry)
+1.0,28,Bajra (Pearl Millet/Cumbu)
+1.0,29,Barley (Jau)
+1.0,30,Ragi (Finger Millet)
+4.0,34,Cauliflower
+4.0,35,Brinjal
+5.0,36,Cashewnuts
+4.0,38,Black pepper
+4.0,39,Turmeric
+4.0,40,Cardamom
+5.0,41,Betelnuts
+4.0,42,Cumin Seed (Jeera)
+4.0,43,Coriander (Leaves)
+7.0,44,Tea
+7.0,45,Coffee
+4.0,46,Methi (Leaves)
+4.0,47,Methi Seeds
+7.0,48,Sugar
+1.0,49,Arhar (Tur/Red Gram)(Whole)
+4.0,50,Green Peas
+7.0,51,Binoula
+6.0,59,Safflower
+1.0,60,Mash
+1.0,61,Kharif Mash
+1.0,62,Riccbcan
+1.0,63,Lentil (Masur)(Whole)
+1.0,64,Field Pea
+6.0,65,Raya
+6.0,66,Toria
+6.0,67,Linseed
+3.0,69,Dhaincha
+5.0,71,Chikoo (Sapota)
+5.0,72,Papaya
+5.0,73,Water Melon
+7.0,74,Gur (Jaggery)
+4.0,75,Guar
+6.0,76,Taramira
+5.0,77,Mousambi (Sweet Lime)
+4.0,78,Tomato
+4.0,80,Cluster beans
+4.0,81,Bitter gourd
+4.0,82,Bottle gourd
+4.0,83,Ashgourd
+4.0,84,Pumpkin
+4.0,85,Bhindi (Ladies Finger)
+4.0,86,Amaranthus
+4.0,87,Green Chilli
+4.0,88,Chilli Capsicum
+4.0,89,Cowpea (Veg)
+5.0,90,Banana - Green
+1.0,91,Dal (Avare)
+1.0,92,Cowpea (Lobia/Karamani)
+1.0,93,Mataki
+4.0,94,Beans
+1.0,95,Moath Dal
+1.0,96,Lak (Teora)
+1.0,97,Other Pulses
+6.0,98,Niger Seed (Ramtil)
+6.0,99,Cotton Seed
+4.0,100,Tapioca
+4.0,102,Amphophalus
+4.0,103,Ginger (Green)
+7.0,104,Cocoa
+4.0,105,Cloves
+4.0,106,Nutmeg
+4.0,107,Mace
+4.0,108,Coriander seed
+4.0,109,Pepper - garbled
+4.0,110,Pepper - ungarbled
+,111,Rubber
+5.0,112,Coconut Seed
+1.0,113,Big Gram
+1.0,114,Kulthi (Horse Gram)
+1.0,115,Karamani
+1.0,116,Thinai (Italian Millet)
+1.0,117,Kodo Millet (Varagu)
+1.0,119,Hybrid Cumbu
+1.0,120,T.V. Cumbu
+1.0,121,Foxtail Millet (Navane)
+1.0,122,Same/Savi
+6.0,123,Castor Seed
+6.0,124,Honge Seed
+6.0,125,Hippe Seed
+6.0,126,Neem Seed
+6.0,128,Pundi Seed
+6.0,129,Copra
+6.0,130,Ambada Seed
+4.0,132,Dry Chillies
+4.0,135,Soanf
+4.0,137,Ajwan
+5.0,138,Coconut
+3.0,139,Sunhemp
+5.0,140,Arecanut (Betelnut/Supari)
+,141,Tobacco
+4.0,142,Myrobolan (Harad)
+4.0,143,Betel Leaves
+7.0,150,Sugarcane
+7.0,151,Jaggery
+4.0,152,Sweet Potato
+4.0,153,Carrot
+4.0,154,Cabbage
+4.0,155,Ladies Finger
+4.0,156,Snake gourd
+4.0,157,Beetroot
+4.0,158,White Pumpkin
+4.0,159,Cucumber (Kheera)
+4.0,160,Ridge gourd (Tori)
+4.0,161,Radish
+4.0,162,Thondekai
+4.0,163,Duster Beans
+4.0,164,Capsicum
+1.0,165,Green Avare (W)
+4.0,166,Alsandikai
+4.0,167,Chow Chow
+4.0,168,Drumstick
+1.0,169,Chapparad Avare
+4.0,170,Thogrikai
+4.0,171,Leafy Vegetable
+5.0,172,Mango (Raw-Ripe)
+4.0,173,Sweet Pumpkin
+4.0,174,Peas Wet
+5.0,175,Jamamkhan
+4.0,176,Seemebadnekai
+4.0,177,Knool Khol
+4.0,178,Suvarna Gadde
+5.0,180,Lime
+5.0,181,Marasebu
+5.0,182,Jack Fruit
+5.0,183,Siddota
+5.0,184,Jamun (Narale Hannu)
+5.0,185,Guava
+5.0,187,Karbuja (Musk Melon)
+5.0,188,Chakotha
+5.0,189,Borehannu
+5.0,190,Pomegranate
+5.0,200,Tender Coconut
+5.0,201,Seetafal
+,203,Wood
+,204,Bamboo
+,205,Cane
+,206,Firewood
+,207,Soapnut (Antawala/Retha)
+4.0,208,Tamarind Seed
+,209,Antawala
+7.0,210,Jute Seed
+3.0,212,Cow
+3.0,213,Ox
+3.0,214,Bull
+3.0,215,Calf
+3.0,216,Buffalo - He
+3.0,217,Buffalo - She
+3.0,218,Sheep
+3.0,219,Goat
+3.0,220,Pigs
+5.0,221,Fig (Anjura/Anjeer)
+5.0,222,Nearle Hannu
+5.0,223,Nelli Kai
+4.0,224,Bunch Beans
+4.0,225,Maragensu
+,226,Skin And Hide
+2.0,228,Rose (Loose)
+2.0,229,Jasmine
+2.0,230,Kakada
+2.0,231,Chrysanthemum (Loose)
+2.0,232,Astera
+2.0,233,Kankambra
+2.0,234,Tube Flower
+2.0,235,Marigold (Calcutta)
+7.0,236,Honey
+1.0,237,Millets
+5.0,238,Cashew Kernnel
+4.0,240,Polherb
+1.0,241,Chennangi (Whole)
+1.0,242,Suram
+4.0,243,Kuchur
+4.0,244,Yam
+4.0,245,Nargasi
+4.0,246,Sompu
+4.0,247,Sarasum
+4.0,248,Rajgir
+3.0,249,Ghee
+1.0,250,Javi
+4.0,252,Haralekai
+4.0,253,Seegu
+4.0,254,Pundi
+4.0,255,Suva (Dill Seed)
+4.0,256,Isabgul (Psyllium)
+,258,Moath Dal
+1.0,259,Masur Dal
+1.0,260,Arhar Dal (Tur Dal)
+4.0,261,Tamarind Fruit
+1.0,262,Beaten Rice
+1.0,263,Bengal Gram Dal (Chana Dal)
+1.0,264,Black Gram Dal (Urd Dal)
+1.0,265,Green Gram Dal (Moong Dal)
+6.0,266,Coconut Oil
+6.0,267,Ground Nut Oil
+6.0,268,Ground Nut Seed
+1.0,269,Avare Dal
+6.0,270,Castor Oil
+1.0,271,Sajje
+3.0,272,Butter
+3.0,273,Dalda
+5.0,274,Balekai
+6.0,276,Gingelly Oil
+4.0,277,Season Leaves
+5.0,278,Dry Grapes
+4.0,279,Gurellu
+7.0,280,Lint
+1.0,281,Alasande Gram
+,282,Ram
+3.0,283,She Goat
+3.0,284,Bullar
+6.0,285,Sunflower Seed
+1.0,286,Soji
+1.0,287,Wheat Atta
+1.0,288,Maida Atta
+1.0,290,Bran
+1.0,291,Sabu Dana
+1.0,293,Broken Rice
+1.0,294,Gramflour
+1.0,295,Chennangi Dal
+4.0,296,Elephant Yam (Suran)
+4.0,297,Yam (Ratalu)
+4.0,298,French Beans (Frasbean)
+4.0,299,Indian Beans (Seam)
+4.0,300,Surat Beans (Papadi)
+1.0,301,Pigeon Pea (Arhar Fali)
+4.0,302,Little gourd (Kundru)
+4.0,303,Pointed gourd (Parval)
+4.0,304,Long Melon (Kakri)
+4.0,305,Kartali (Kantola)
+4.0,306,Round gourd
+4.0,307,Rat Tail Radish (Mogari)
+4.0,308,Peas cod
+4.0,309,Turmeric (raw)
+5.0,310,Lemon
+4.0,311,Sponge gourd
+6.0,312,Groundnut pods (raw)
+5.0,313,Papaya (Raw)
+6.0,314,Groundnut (Split)
+7.0,315,Coca
+4.0,316,Cinammon (Dalchini)
+4.0,317,Kacholam
+4.0,318,Colacasia
+,320,Broomstick (Flower Broom)
+4.0,321,Bay leaf (Tejpatta)
+,322,Resinwood
+,323,Torchwood
+6.0,324,Mustard Oil
+5.0,325,Almond (Badam)
+5.0,326,Apricot (Jardalu/Khumani)
+5.0,327,Persimon (Japani Fal)
+5.0,328,Cherry
+5.0,329,Plum
+5.0,330,Pear (Marasebu)
+5.0,331,Peach
+4.0,332,Squash (Chappal Kadoo)
+4.0,335,Mahua
+5.0,336,Kinnow
+5.0,337,Lukad
+4.0,338,Saffron
+4.0,339,Lotus Sticks
+4.0,340,Mushrooms
+4.0,341,Turnip
+4.0,342,Spinach
+5.0,343,Walnut
+6.0,344,Indian Colza (Sarson)
+3.0,345,Dry Fodder
+3.0,346,Green Fodder
+1.0,347,Peas (Dry)
+,348,Wool
+4.0,349,Tinda
+5.0,350,Galgal (Lemon)
+5.0,351,Litchi
+5.0,352,Custard Apple (Sharifa)
+,353,Goat Hair
+,354,Camel Hair
+5.0,355,Amla (Nelli Kai)
+5.0,357,Ber (Zizyphus/Borehannu)
+4.0,358,Onion Green
+1.0,359,Gram Raw (Chholia)
+4.0,360,Mint (Pudina)
+3.0,361,Egypian Clover (Barseem)
+1.0,362,Kabuli Chana (Chickpeas-White)
+2.0,363,Gladiolus Cut Flower
+2.0,364,Gladiolus Bulb
+,365,Flower Broom
+3.0,366,Fish
+3.0,367,Egg
+3.0,368,Cock
+3.0,369,Hen
+3.0,370,Duck
+4.0,371,Mahua Seed (Hippe seed)
+3.0,372,Khoya
+2.0,373,Rose (Tata)
+2.0,374,Rose (Local)
+2.0,375,Carnation
+2.0,376,Jarbara
+2.0,377,Tube Rose (Single)
+2.0,378,Lilly
+2.0,379,Anthorium
+2.0,380,BOP
+2.0,381,Orchid
+2.0,382,Daila (Chandni)
+2.0,401,Tube Rose (Double)
+2.0,402,Chrysanthemum
+2.0,403,Lotus
+2.0,404,Patti Calcutta
+2.0,405,Marigold (loose)
+2.0,406,Jaffri
+2.0,407,Marget
+2.0,408,Tube Rose (Loose)
+2.0,409,Raibel
+2.0,410,Delha
+2.0,411,Mahedi
+1.0,412,White Peas
+4.0,413,Guar Seed (Cluster Beans Seed)
+1.0,414,Paddy (Dhan)(Basmati)
+1.0,415,Kutki
+3.0,416,Buttery
+7.0,417,Ambady/Mesta
+5.0,418,Bael
+4.0,419,Amranthas Red
+4.0,420,Other green and fresh vegetables
+4.0,421,Poppy seeds
+4.0,422,Mango powder
+5.0,423,Dried mango
+4.0,424,Nigella seeds
+4.0,425,Poppy capsules
+4.0,426,Kutki
+4.0,427,Macoy
+4.0,428,Muleti
+1.0,429,White Muesli
+,430,Stone pulverizer
+4.0,431,Pippali
+4.0,432,Liquor turmeric
+3.0,433,Sanay
+4.0,434,Asparagus
+4.0,435,Basil
+4.0,436,Vadang
+4.0,437,Vatsanabha
+4.0,438,Chandrashoor
+6.0,439,Karanja seeds
+7.0,440,Stevia
+2.0,441,Palash flowers
+2.0,442,Dhawai flowers
+2.0,443,Ashwagandha
+2.0,444,Asalia
+4.0,445,Nigella seeds
+1.0,446,Muesli
+4.0,447,Pupadia
+2.0,448,Bhui Amlaya
+2.0,449,Brahmi
+,450,Sandalwood
+2.0,451,Absinthe
+2.0,452,Giloy
+2.0,453,Gudmar
+2.0,454,Guggal
+2.0,455,Spikenard
+2.0,456,Kalihari
+2.0,457,Kalmegh
+5.0,458,Kokum
+2.0,459,Kooth
+2.0,460,Ratanjot
+2.0,461,Gulli
+2.0,462,Glardia
+2.0,463,Tulip
+2.0,464,Sevanti
+2.0,465,Irish
+2.0,466,Sweet Sultan
+2.0,467,Cineraria
+2.0,468,Salvia
+2.0,469,Gypsophila
+2.0,470,Limonia (status)
+2.0,471,Gamphrena
+2.0,472,Cossandra
+2.0,473,Hydrangea
+2.0,474,Heliconia species
+2.0,475,Golden rod
+2.0,476,Dianthus
+2.0,477,Sweet William
+2.0,478,Clarkia
+2.0,479,Lupine
+2.0,480,Calendula
+2.0,481,Kevda
+2.0,482,Balsam
+4.0,483,Banana flower
+4.0,484,Banana stem
+4.0,485,Banana Leaf
+4.0,486,Curry Leaf
+4.0,487,Brocoli
+4.0,488,Sundaikai
+4.0,489,Perandai
+4.0,490,Siru Kizhagu
+4.0,491,Bajji chilli
+4.0,492,Double Beans
+4.0,493,Red Cabbage
+5.0,494,Goose berry (Nellikkai)
+5.0,495,Dragon fruit
+5.0,496,Water Apple
+5.0,497,Bread Fruit
+5.0,498,Wild lemon
+5.0,499,Wood Apple
+2.0,500,Nerium
+4.0,501,kakatan
+4.0,502,Marikozhunthu
+4.0,503,Tulasi
+4.0,504,Ma.Inji
+,505,Asgand
+,506,Ashoka
+,507,Atis
+,508,Behada
+,509,Chironji
+,510,Flax seeds
+,511,Gond
+,512,Harrah
+,513,Jaee
+,514,Khirni
+,515,Laha
+,516,Muskmelon Seeds
+,517,Rala
+,518,Ramphal
+,519,Rayee
+,520,Soha
+,521,Water chestnut
+,522,Wax

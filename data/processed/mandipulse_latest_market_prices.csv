@@ -1,0 +1,6 @@
+market_name,variety,Latest_Available_Date,Latest_Modal_Price,Latest_Min_Price,Latest_Max_Price,Source_Observations,Days_Old,Data_Freshness
+Noida,Deshi,2025-04-03,630.0,520,700,1,210,STALE
+Muradnagar,Deshi,2025-10-28,2500.0,2400,2600,1,2,FRESH
+Ghaziabad,Deshi,2025-10-30,1900.0,1700,2100,2,0,FRESH
+Hapur,Deshi,2025-10-30,1960.0,1900,2000,1,0,FRESH
+Noida,Hybrid,2025-10-30,2000.0,1900,2100,1,0,FRESH

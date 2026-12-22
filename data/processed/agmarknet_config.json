@@ -1,0 +1,23 @@
+{
+    "api_base": "https://agmarknet.ceda.ashoka.edu.in/api",
+    "state": {
+        "name": "Uttar Pradesh",
+        "state_id": 9
+    },
+    "district": {
+        "name": "Ghaziabad",
+        "district_id": 140
+    },
+    "commodities": {
+        "Tomato": {
+            "commodity_id": 78,
+            "category_id": 4
+        }
+    },
+    "markets": {
+        "Ghaziabad": 324,
+        "Hapur": 1900,
+        "Muradnagar": 2534,
+        "Noida": 3446
+    }
+}

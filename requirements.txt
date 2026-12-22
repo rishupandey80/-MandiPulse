@@ -1,0 +1,11 @@
+beautifulsoup4
+matplotlib
+numpy
+pandas
+plotly
+requests
+scikit-learn
+SQLAlchemy
+streamlit
+urllib3
+psycopg2-binary

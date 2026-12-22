@@ -1,0 +1,2 @@
+observation_date,state_name,district_name,market_name,commodity,variety,modal_price,min_price,max_price,observation_count
+2023-01-02,Uttar Pradesh,Ghaziabad,Ghaziabad,Tomato,Deshi,1250.0,1200,1300,1

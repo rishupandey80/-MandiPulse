@@ -1,0 +1,30 @@
+{
+    "api_base": "https://api.ceda.ashoka.edu.in/v1",
+    "state": {
+        "name": "Uttar Pradesh",
+        "state_id": 9
+    },
+    "commodity": {
+        "name": "Tomato",
+        "commodity_id": 78,
+        "category_id": 4
+    },
+    "markets": {
+        "Ghaziabad": {
+            "market_id": 324,
+            "district_id": 140
+        },
+        "Hapur": {
+            "market_id": 1900,
+            "district_id": 140
+        },
+        "Muradnagar": {
+            "market_id": 2534,
+            "district_id": 140
+        },
+        "Noida": {
+            "market_id": 3446,
+            "district_id": 140
+        }
+    }
+}

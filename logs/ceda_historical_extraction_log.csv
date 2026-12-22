@@ -1,0 +1,65 @@
+timestamp,market_name,from_date,to_date,status,record_count,message
+2026-11-19T23:40:22,Ghaziabad,2023-01-02,2023-01-31,SUCCESS,29,
+2026-11-19T23:40:22,Ghaziabad,2023-02-01,2023-03-02,SUCCESS,28,
+2026-11-19T23:40:23,Ghaziabad,2023-03-03,2023-04-01,SUCCESS,28,
+2026-11-19T23:40:23,Ghaziabad,2023-04-02,2023-05-01,SUCCESS,29,
+2026-11-19T23:40:24,Ghaziabad,2023-05-02,2023-05-31,SUCCESS,30,
+2026-11-19T23:40:31,Ghaziabad,2023-06-01,2023-06-30,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:40:37,Ghaziabad,2023-07-01,2023-07-30,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:40:43,Ghaziabad,2023-07-31,2023-08-29,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:40:50,Ghaziabad,2023-08-30,2023-09-28,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:40:56,Ghaziabad,2023-09-29,2023-10-28,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:41:03,Ghaziabad,2023-10-29,2023-11-27,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:41:09,Ghaziabad,2023-11-28,2023-12-27,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:41:16,Ghaziabad,2023-12-28,2024-01-26,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:41:22,Ghaziabad,2024-01-27,2024-02-25,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:41:28,Ghaziabad,2024-02-26,2024-03-26,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:41:35,Ghaziabad,2024-03-27,2024-04-25,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:41:41,Ghaziabad,2024-04-26,2024-05-25,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:41:48,Ghaziabad,2024-05-26,2024-06-24,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:41:54,Ghaziabad,2024-06-25,2024-07-24,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:42:01,Ghaziabad,2024-07-25,2024-08-23,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:42:07,Ghaziabad,2024-08-24,2024-09-22,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:42:13,Ghaziabad,2024-09-23,2024-10-22,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:42:20,Ghaziabad,2024-10-23,2024-11-21,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:42:26,Ghaziabad,2024-11-22,2024-12-21,FAILED,0,429 Client Error: Too Many Requests for url: https://api.ceda.ashoka.edu.in/v1/agmarknet/prices
+2026-11-19T23:44:39,Ghaziabad,2023-06-01,2023-06-30,SUCCESS,29,
+2026-11-19T23:44:39,Ghaziabad,2023-07-01,2023-07-30,SUCCESS,24,
+2026-11-19T23:44:40,Ghaziabad,2023-07-31,2023-08-29,SUCCESS,15,
+2026-11-19T23:44:40,Ghaziabad,2023-08-30,2023-09-28,SUCCESS,29,
+2026-11-19T23:44:41,Ghaziabad,2023-09-29,2023-10-28,SUCCESS,29,
+2026-11-19T23:44:41,Ghaziabad,2023-10-29,2023-11-27,SUCCESS,29,
+2026-11-19T23:44:42,Ghaziabad,2023-11-28,2023-12-27,SUCCESS,26,
+2026-11-19T23:44:42,Ghaziabad,2023-12-28,2024-01-26,SUCCESS,29,
+2026-11-19T23:44:43,Ghaziabad,2024-01-27,2024-02-25,SUCCESS,29,
+2026-11-19T23:44:43,Ghaziabad,2024-02-26,2024-03-26,SUCCESS,26,
+2026-11-19T23:44:44,Ghaziabad,2024-03-27,2024-04-25,SUCCESS,26,
+2026-11-19T23:44:44,Ghaziabad,2024-04-26,2024-05-25,SUCCESS,28,
+2026-11-19T23:44:45,Ghaziabad,2024-05-26,2024-06-24,SUCCESS,29,
+2026-11-19T23:44:45,Ghaziabad,2024-06-25,2024-07-24,SUCCESS,29,
+2026-11-19T23:44:46,Ghaziabad,2024-07-25,2024-08-23,SUCCESS,27,
+2026-11-19T23:44:46,Ghaziabad,2024-08-24,2024-09-22,SUCCESS,29,
+2026-11-19T23:44:47,Ghaziabad,2024-09-23,2024-10-22,SUCCESS,29,
+2026-11-19T23:44:47,Ghaziabad,2024-10-23,2024-11-21,SUCCESS,24,
+2026-11-19T23:44:48,Ghaziabad,2024-11-22,2024-12-21,SUCCESS,21,
+2026-11-19T23:44:48,Ghaziabad,2024-12-22,2025-01-20,SUCCESS,25,
+2026-11-19T23:44:49,Ghaziabad,2025-01-21,2025-02-19,SUCCESS,29,
+2026-11-19T23:44:49,Ghaziabad,2025-02-20,2025-03-21,SUCCESS,28,
+2026-11-19T23:44:50,Ghaziabad,2025-03-22,2025-04-20,SUCCESS,54,
+2026-11-19T23:44:50,Ghaziabad,2025-04-21,2025-05-20,SUCCESS,55,
+2026-11-19T23:44:51,Ghaziabad,2025-05-21,2025-06-19,SUCCESS,54,
+2026-11-19T23:44:51,Ghaziabad,2025-06-20,2025-07-19,SUCCESS,54,
+2026-11-19T23:44:52,Ghaziabad,2025-07-20,2025-08-18,SUCCESS,50,
+2026-11-19T23:44:52,Ghaziabad,2025-08-19,2025-09-17,SUCCESS,42,
+2026-11-19T23:44:53,Ghaziabad,2025-09-18,2025-10-17,SUCCESS,49,
+2026-11-19T23:44:54,Ghaziabad,2025-10-18,2025-10-30,SUCCESS,20,
+2026-11-19T23:44:54,Hapur,2023-01-02,2023-01-31,SUCCESS,25,
+2026-11-19T23:44:55,Hapur,2023-02-01,2023-03-02,SUCCESS,23,
+2026-11-19T23:44:56,Hapur,2023-03-03,2023-04-01,SUCCESS,23,
+2026-11-19T23:44:56,Hapur,2023-04-02,2023-05-01,SUCCESS,25,
+2026-11-19T23:44:57,Hapur,2023-05-02,2023-05-31,SUCCESS,24,
+2026-11-19T23:44:57,Hapur,2023-06-01,2023-06-30,SUCCESS,26,
+2026-11-19T23:44:58,Hapur,2023-07-01,2023-07-30,SUCCESS,20,
+2026-11-19T23:44:58,Hapur,2023-07-31,2023-08-29,SUCCESS,15,
+2026-11-19T23:44:59,Hapur,2023-08-30,2023-09-28,SUCCESS,25,
+2026-11-19T23:44:59,Hapur,2023-09-29,2023-10-28,SUCCESS,24,

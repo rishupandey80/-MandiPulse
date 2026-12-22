@@ -1,0 +1,298 @@
+{
+    "output": {
+        "type": "success",
+        "message": "Data exists",
+        "data": [
+            {
+                "date": "2024-05-26T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 900,
+                "max_price": 1000,
+                "modal_price": 950
+            },
+            {
+                "date": "2024-05-27T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 850,
+                "max_price": 1000,
+                "modal_price": 930
+            },
+            {
+                "date": "2024-05-28T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 875,
+                "max_price": 975,
+                "modal_price": 925
+            },
+            {
+                "date": "2024-05-29T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 850,
+                "max_price": 940,
+                "modal_price": 920
+            },
+            {
+                "date": "2024-05-30T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 800,
+                "max_price": 850,
+                "modal_price": 825
+            },
+            {
+                "date": "2024-05-31T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 700,
+                "max_price": 800,
+                "modal_price": 750
+            },
+            {
+                "date": "2024-06-02T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 700,
+                "max_price": 850,
+                "modal_price": 750
+            },
+            {
+                "date": "2024-06-03T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 800,
+                "max_price": 900,
+                "modal_price": 850
+            },
+            {
+                "date": "2024-06-04T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 800,
+                "max_price": 900,
+                "modal_price": 860
+            },
+            {
+                "date": "2024-06-05T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 800,
+                "max_price": 950,
+                "modal_price": 860
+            },
+            {
+                "date": "2024-06-06T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 800,
+                "max_price": 880,
+                "modal_price": 840
+            },
+            {
+                "date": "2024-06-07T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 800,
+                "max_price": 900,
+                "modal_price": 850
+            },
+            {
+                "date": "2024-06-08T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 800,
+                "max_price": 900,
+                "modal_price": 850
+            },
+            {
+                "date": "2024-06-09T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 800,
+                "max_price": 900,
+                "modal_price": 850
+            },
+            {
+                "date": "2024-06-10T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 820,
+                "max_price": 920,
+                "modal_price": 870
+            },
+            {
+                "date": "2024-06-11T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 800,
+                "max_price": 900,
+                "modal_price": 860
+            },
+            {
+                "date": "2024-06-12T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 800,
+                "max_price": 900,
+                "modal_price": 850
+            },
+            {
+                "date": "2024-06-13T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 700,
+                "max_price": 850,
+                "modal_price": 800
+            },
+            {
+                "date": "2024-06-14T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 900,
+                "max_price": 960,
+                "modal_price": 920
+            },
+            {
+                "date": "2024-06-15T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 970,
+                "max_price": 1060,
+                "modal_price": 1015
+            },
+            {
+                "date": "2024-06-16T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 1000,
+                "max_price": 1100,
+                "modal_price": 1050
+            },
+            {
+                "date": "2024-06-17T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 1270,
+                "max_price": 1400,
+                "modal_price": 1325
+            },
+            {
+                "date": "2024-06-18T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 1450,
+                "max_price": 1650,
+                "modal_price": 1550
+            },
+            {
+                "date": "2024-06-19T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 1700,
+                "max_price": 1800,
+                "modal_price": 1750
+            },
+            {
+                "date": "2024-06-20T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 1900,
+                "max_price": 2000,
+                "modal_price": 1960
+            },
+            {
+                "date": "2024-06-21T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 1900,
+                "max_price": 2000,
+                "modal_price": 1950
+            },
+            {
+                "date": "2024-06-22T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 1900,
+                "max_price": 2000,
+                "modal_price": 1960
+            },
+            {
+                "date": "2024-06-23T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 2000,
+                "max_price": 2100,
+                "modal_price": 2050
+            },
+            {
+                "date": "2024-06-24T00:00:00.000Z",
+                "commodity_id": 78,
+                "census_state_id": 9,
+                "census_district_id": 140,
+                "market_id": 324,
+                "min_price": 2000,
+                "max_price": 2100,
+                "modal_price": 2050
+            }
+        ]
+    }
+}

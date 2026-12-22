@@ -1,0 +1,9 @@
+Comparison_Date,Variety,Market,Quantity_Quintals,Price_Difference_Per_Quintal,Theoretical_Extra_Cost
+2025-10-30,Deshi,Ghaziabad,10,0.0,0.0
+2025-10-30,Deshi,Ghaziabad,25,0.0,0.0
+2025-10-30,Deshi,Ghaziabad,50,0.0,0.0
+2025-10-30,Deshi,Ghaziabad,100,0.0,0.0
+2025-10-30,Deshi,Hapur,10,60.0,600.0
+2025-10-30,Deshi,Hapur,25,60.0,1500.0
+2025-10-30,Deshi,Hapur,50,60.0,3000.0
+2025-10-30,Deshi,Hapur,100,60.0,6000.0

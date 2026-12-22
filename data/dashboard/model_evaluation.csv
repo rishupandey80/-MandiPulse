@@ -1,0 +1,6 @@
+Model_Name,Mean_Absolute_Error,Root_Mean_Squared_Error,Mean_Absolute_Percentage_Error,Model_Selection
+Persistence Baseline,228.49,348.9,10.37,Best Model
+Gradient Boosting,270.72,381.38,12.72,Not Selected
+Moving Average,310.99,441.43,14.1,Not Selected
+Random Forest,513.1,751.46,24.57,Not Selected
+Decision Tree,538.08,734.69,24.96,Not Selected

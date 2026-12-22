@@ -1,0 +1,5 @@
+market_name,district,state,address,pincode,latitude,longitude,address_status,coordinate_status,source
+Ghaziabad,Ghaziabad,Uttar Pradesh,,,,,Conflicting directory records - manual verification required,Pending verification,KisanBaba directory; conflicting PIN codes
+Hapur,Hapur,Uttar Pradesh,"APMC, New Mandi, Hapur",245101,,,Secondary directory evidence,Pending verification,NaPanta and Bharat Kheti
+Muradnagar,Ghaziabad,Uttar Pradesh,"Agriculture Produce Market Committee, Muradnagar",201206,,,Secondary directory evidence,Pending verification,Bharat Kheti
+Noida,Gautam Buddha Nagar,Uttar Pradesh,"Naveen Fal Sabzi Mandi and Pushp Mandi Sthal, Plot A-1, Sector 88, Phase II",201305,,,Official eAuction notice,Pending verification,Government eAuction portal

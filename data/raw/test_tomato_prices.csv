@@ -1,0 +1,17 @@
+t,cmdty,market_id,market_name,state_id,state_name,district_id,district_name,variety,p_min,p_max,p_modal
+2025-01-07,Tomato,324,Ghaziabad,9,Uttar Pradesh,140,Ghaziabad,Deshi,1580,1685,1635
+2025-01-07,Tomato,1900,Hapur,9,Uttar Pradesh,140,Ghaziabad,Deshi,1300,1380,1350
+2025-01-07,Tomato,3446,Noida,9,Uttar Pradesh,140,Ghaziabad,Hybrid,1500,1600,1550
+2025-01-06,Tomato,324,Ghaziabad,9,Uttar Pradesh,140,Ghaziabad,Deshi,1600,1680,1640
+2025-01-06,Tomato,3446,Noida,9,Uttar Pradesh,140,Ghaziabad,Hybrid,1600,1685,1645
+2025-01-06,Tomato,1900,Hapur,9,Uttar Pradesh,140,Ghaziabad,Deshi,1400,1500,1470
+2025-01-05,Tomato,1900,Hapur,9,Uttar Pradesh,140,Ghaziabad,Deshi,1450,1560,1500
+2025-01-04,Tomato,1900,Hapur,9,Uttar Pradesh,140,Ghaziabad,Deshi,1500,1580,1520
+2025-01-04,Tomato,324,Ghaziabad,9,Uttar Pradesh,140,Ghaziabad,Deshi,1600,1700,1650
+2025-01-03,Tomato,324,Ghaziabad,9,Uttar Pradesh,140,Ghaziabad,Deshi,1600,1700,1650
+2025-01-03,Tomato,3446,Noida,9,Uttar Pradesh,140,Ghaziabad,Hybrid,1550,1640,1600
+2025-01-03,Tomato,1900,Hapur,9,Uttar Pradesh,140,Ghaziabad,Deshi,1600,1700,1650
+2025-01-02,Tomato,3446,Noida,9,Uttar Pradesh,140,Ghaziabad,Hybrid,1750,1885,1850
+2025-01-02,Tomato,1900,Hapur,9,Uttar Pradesh,140,Ghaziabad,Deshi,1750,1860,1800
+2025-01-02,Tomato,324,Ghaziabad,9,Uttar Pradesh,140,Ghaziabad,Deshi,1810,1910,1860
+2025-01-01,Tomato,3446,Noida,9,Uttar Pradesh,140,Ghaziabad,Hybrid,1800,1910,1870

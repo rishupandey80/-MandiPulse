@@ -1,0 +1,31 @@
+{
+    "source": "CEDA Agmarknet API",
+    "api_base": "https://api.ceda.ashoka.edu.in/v1",
+    "commodity": "Tomato",
+    "commodity_id": 78,
+    "state": "Uttar Pradesh",
+    "state_id": 9,
+    "markets": {
+        "Ghaziabad": 324,
+        "Hapur": 1900,
+        "Muradnagar": 2534,
+        "Noida": 3446
+    },
+    "historical_data_start": "2023-01-02",
+    "historical_data_end": "2025-10-30",
+    "historical_records_returned": 3042,
+    "historical_control_test": {
+        "from_date": "2025-10-24",
+        "to_date": "2025-10-30",
+        "records": 27,
+        "status": "Data exists"
+    },
+    "post_cutoff_test": {
+        "from_date": "2025-10-31",
+        "to_date": "2025-11-06",
+        "records": 0,
+        "status": "No data exists"
+    },
+    "verified_on": "2026-11-19T23:12:23.800464",
+    "conclusion": "No Tomato price records were available after 2025-10-30 for the four tested markets."
+}

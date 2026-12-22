@@ -1,0 +1,42 @@
+# Streamlit secrets and environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Backup files
+*_backup*
+*.bak
+*.old
+
+# Temporary and log files
+*.log
+temp/
+tmp/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Pre-repair notebook backups
+*_pre_repair*
