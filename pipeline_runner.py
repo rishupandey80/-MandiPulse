@@ -341,8 +341,6 @@ def run_universal_etl(file_path, table_name, pipeline_name, db_engine):
             "logging_status": logging_status
         }
 
-# Insert validated records into PostgreSQL with execution logging
-
 # Execute ETL only for records that are not already in PostgreSQL
 def run_incremental_etl(
     file_path, table_name, pipeline_name, db_engine, dry_run=True
