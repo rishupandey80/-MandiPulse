@@ -29,6 +29,30 @@ analysis, machine learning, and an interactive Streamlit dashboard.
 6. Geographic Market Intelligence
 7. Smart Price Alerts
 
+
+## Dashboard Preview
+
+### 1. Overview
+![MandiPulse Overview](docs/screenshots/01_overview.png)
+
+### 2. Price Explorer
+![Price Explorer](docs/screenshots/02_price_explorer.png)
+
+### 3. Forecasting
+![Price Forecasting](docs/screenshots/03_forecasting.png)
+
+### 4. Anomaly Detection
+![Anomaly Detection](docs/screenshots/04_anomaly_detection.png)
+
+### 5. Procurement Advisor
+![Procurement Advisor](docs/screenshots/05_procurement_advisor.png)
+
+### 6. Market Intelligence
+![Market Intelligence](docs/screenshots/06_market_intelligence.png)
+
+### 7. Smart Alerts
+![Smart Alerts](docs/screenshots/07_smart_alerts.png)
+
 ## Technology Stack
 
 - Python
@@ -89,11 +113,10 @@ Database name: `Mandi_plus`
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/MandiPulse.git
+git clone https://github.com/rishupandey80/-MandiPulse.git
 cd MandiPulse
 ```
 
-Replace YOUR_USERNAME with your GitHub username.
 
 ### 2. Create a Virtual Environment
 ```bash
@@ -219,7 +242,6 @@ Never commit passwords, API credentials, or private database configuration.
 - Expand support for multiple agricultural commodities.
 - Integrate additional agricultural market data sources.
 - Improve forecasting and model evaluation.
-- Add automated scheduled ingestion.
 - Enhance geographic market intelligence.
 - Introduce configurable market and commodity alerts.
 
@@ -233,4 +255,4 @@ Data Analytics | Python | SQL | PostgreSQL | Power BI | Machine Learning
 
 MandiPulse currently includes historical Tomato price analysis, PostgreSQL integration, a standalone ETL runner, forecasting and anomaly analysis workflows, procurement intelligence, geographic analysis, and a Streamlit dashboard.
 
-Further improvements and commodity expansion are planned.
+The current planned project scope is complete. Multi-commodity expansion and additional data integrations may be considered as future enhancements.
